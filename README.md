@@ -57,25 +57,76 @@ I created Provenance EMU, iFly, and iCube, and maintain the Virtual Jaguar libre
       <sub>USBSmart replaying a saved four-drive hardware scan.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://joemattiello.dev/DriveManager/"><img src="assets/drivemanager-rack.webp" width="320" alt="Drive Manager's Rack view: one row per drive grouped by Thunderbolt and USB port, with volumes, free space, read speed and a role tag"></a><br>
+      <strong><a href="https://github.com/JoeMatt/DriveManager">Drive Manager</a></strong><br>
+      macOS dashboard for external drives: which drive sits on which port and hub, its volumes, speed and free space. Copies between drives and verifies every file.<br>
+      <sub><a href="https://joemattiello.dev/DriveManager/">Project page</a> · Rack view from the design prototype. Talks to USBSmart and Drobo DriverKit over <a href="https://github.com/JoeMatt/drivelink">DriveLink</a>.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://provenance-emu.com/emulator-content-server/"><img src="assets/emulator-content-server.webp" width="320" alt="The Emulator Content Server web library: a grid of game covers filtered by system"></a><br>
+      <strong><a href="https://github.com/Provenance-Emu/emulator-content-server">Emulator Content Server</a></strong><br>
+      Headless library server for ROMs, saves, artwork and BIOS files, shared by Provenance, iFly and iCube.<br>
+      <sub><a href="https://provenance-emu.com/emulator-content-server/">Project page</a> · <a href="https://github.com/Provenance-Emu/emulator-content-server/releases">Releases</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite#screenshots"><img src="assets/jaguar-240p-main-menu.webp" width="320" alt="The 240p Test Suite main menu on the Atari Jaguar: Test Patterns, Video Tests, Audio Tests, Hardware Tools and Screen Savers"></a><br>
+      <strong><a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite">Atari Jaguar 240p Test Suite</a></strong><br>
+      Calibration patterns, lag tests and hardware probes on one bare-metal Jaguar cart ROM. <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite/releases">v1.3.1</a> runs in PAL or NTSC.<br>
+      <sub>Fork of BitJag's port of <a href="https://github.com/ArtemioUrbina/240pTestSuite">Artemio Urbina's suite</a>. Captured in the Virtual Jaguar libretro core.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite#screenshots"><img src="assets/jaguar-240p-smpte-bars.webp" width="320" alt="SMPTE color bars from the 240p Test Suite on the Atari Jaguar"></a><br>
+      <strong>SMPTE color bars</strong><br>
+      Its CI builds the Virtual Jaguar core and boots every PR's ROM for 60 frames, then uploads the last frame.<br>
+      <sub><a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml">Smoke-test workflow</a></sub>
+    </td>
+  </tr>
 </table>
 
 - **[Wayfair mobile infrastructure](https://joemattiello.dev/#impact)** · Built a video compression and caching pipeline with an estimated **$2M/year** in bandwidth savings.
+
+### GitHub activity
+
+<p align="center">
+  <a href="https://github.com/JoeMatt">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=JoeMatt&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;theme=radical"
+      alt="Joseph Mattiello’s GitHub contribution statistics"
+      width="495"
+    />
+  </a>
+</p>
 
 ### Open source highlights
 
 | Repo | Stars | Role | What it is |
 |---|---|---|---|
-| [**Provenance-Emu/Provenance**](https://github.com/Provenance-Emu/Provenance) | ![](https://img.shields.io/github/stars/Provenance-Emu/Provenance?style=flat-square&label=&color=00e599) | Creator · Lead | iOS/tvOS/macOS multi-system emulator. App Store. |
-| [**HeroTransitions/Hero**](https://github.com/HeroTransitions/Hero) | ![](https://img.shields.io/github/stars/HeroTransitions/Hero?style=flat-square&label=&color=00e599) | Admin · Maintainer | Custom view-controller transitions for Swift. |
-| [**libretro/virtualjaguar-libretro**](https://github.com/libretro/virtualjaguar-libretro) | ![](https://img.shields.io/github/stars/libretro/virtualjaguar-libretro?style=flat-square&label=&color=00e599) | Maintainer | First OSS Atari Jaguar CD emulation. |
-| [**JoeMatt/atari_jaguar_240p_test_suite**](https://github.com/JoeMatt/atari_jaguar_240p_test_suite) | ![](https://img.shields.io/github/stars/JoeMatt/atari_jaguar_240p_test_suite?style=flat-square&label=&color=00e599) | Maintainer · AI-built | Bare-metal m68k Jaguar — built with Claude Code. |
-| [**RxSwiftCommunity/RxRealm**](https://github.com/RxSwiftCommunity/RxRealm) | ![](https://img.shields.io/github/stars/RxSwiftCommunity/RxRealm?style=flat-square&label=&color=00e599) | Maintainer | RxSwift bindings for Realm. |
-| [**RxSwiftCommunity/RxReachability**](https://github.com/RxSwiftCommunity/RxReachability) | ![](https://img.shields.io/github/stars/RxSwiftCommunity/RxReachability?style=flat-square&label=&color=00e599) | Maintainer | RxSwift bindings for network reachability. |
-| [**CoreOffice/XMLCoder**](https://github.com/CoreOffice/XMLCoder) | ![](https://img.shields.io/github/stars/CoreOffice/XMLCoder?style=flat-square&label=&color=00e599) | Major contributor | Codable XML parsing in Swift. |
+| <img src="assets/logos/oss-provenance-emu.webp" width="20" height="20" alt="" align="absmiddle"> [**Provenance-Emu/Provenance**](https://github.com/Provenance-Emu/Provenance) | ![](https://img.shields.io/github/stars/Provenance-Emu/Provenance?style=flat-square&label=&color=00e599) | Creator · Lead | iOS/tvOS/macOS multi-system emulator. App Store. |
+| <img src="assets/logos/oss-provenance-emu.webp" width="20" height="20" alt="" align="absmiddle"> [**Provenance-Emu/iCube**](https://github.com/Provenance-Emu/iCube) | ![](https://img.shields.io/github/stars/Provenance-Emu/iCube?style=flat-square&label=&color=00e599) | Creator | GameCube and Wii emulation for iOS, built on Dolphin. |
+| <img src="assets/logos/oss-herotransitions.webp" width="20" height="20" alt="" align="absmiddle"> [**HeroTransitions/Hero**](https://github.com/HeroTransitions/Hero) | ![](https://img.shields.io/github/stars/HeroTransitions/Hero?style=flat-square&label=&color=00e599) | Admin · Maintainer | Custom view-controller transitions for Swift. |
+| <img src="assets/logos/oss-rxswiftcommunity.webp" width="20" height="20" alt="" align="absmiddle"> [**RxSwiftCommunity/RxRealm**](https://github.com/RxSwiftCommunity/RxRealm) | ![](https://img.shields.io/github/stars/RxSwiftCommunity/RxRealm?style=flat-square&label=&color=00e599) | Maintainer | RxSwift bindings for Realm. |
+| <img src="assets/logos/oss-rxswiftcommunity.webp" width="20" height="20" alt="" align="absmiddle"> [**RxSwiftCommunity/RxReachability**](https://github.com/RxSwiftCommunity/RxReachability) | ![](https://img.shields.io/github/stars/RxSwiftCommunity/RxReachability?style=flat-square&label=&color=00e599) | Maintainer | RxSwift bindings for network reachability. |
+| <img src="assets/logos/oss-coreoffice.webp" width="20" height="20" alt="" align="absmiddle"> [**CoreOffice/XMLCoder**](https://github.com/CoreOffice/XMLCoder) | ![](https://img.shields.io/github/stars/CoreOffice/XMLCoder?style=flat-square&label=&color=00e599) | Major contributor | Codable XML parsing in Swift. |
+| <img src="assets/logos/oss-libretro.webp" width="20" height="20" alt="" align="absmiddle"> [**libretro/virtualjaguar-libretro**](https://github.com/libretro/virtualjaguar-libretro) | ![](https://img.shields.io/github/stars/libretro/virtualjaguar-libretro?style=flat-square&label=&color=00e599) | Maintainer | First OSS Atari Jaguar CD emulation. |
+| <img src="assets/logos/dir-jag240p.webp" width="20" height="20" alt="" align="absmiddle"> [**JoeMatt/atari_jaguar_240p_test_suite**](https://github.com/JoeMatt/atari_jaguar_240p_test_suite) | ![](https://img.shields.io/github/stars/JoeMatt/atari_jaguar_240p_test_suite?style=flat-square&label=&color=00e599) | Maintainer | Bare-metal m68k Jaguar calibration ROM, built with Claude Code. |
+| <img src="assets/logos/oss-provenance-emu.webp" width="20" height="20" alt="" align="absmiddle"> [**Provenance-Emu/emulator-content-server**](https://github.com/Provenance-Emu/emulator-content-server) | ![](https://img.shields.io/github/stars/Provenance-Emu/emulator-content-server?style=flat-square&label=&color=00e599) | Creator | Headless ROM, save, artwork and BIOS server for the emulators. |
+| <img src="assets/logos/dir-drobo.webp" width="20" height="20" alt="" align="absmiddle"> [**JoeMatt/drobo-driverkit**](https://github.com/JoeMatt/drobo-driverkit) | ![](https://img.shields.io/github/stars/JoeMatt/drobo-driverkit?style=flat-square&label=&color=00e599) | Creator | DriverKit driver for the Drobo 8D on Apple silicon. |
+| <img src="assets/logos/dir-usbsmart.webp" width="20" height="20" alt="" align="absmiddle"> [**JoeMatt/usbsmart**](https://github.com/JoeMatt/usbsmart) | ![](https://img.shields.io/github/stars/JoeMatt/usbsmart?style=flat-square&label=&color=00e599) | Creator | SMART health for SATA drives in USB docks. |
+| <img src="assets/logos/dir-drivemanager.webp" width="20" height="20" alt="" align="absmiddle"> [**JoeMatt/DriveManager**](https://github.com/JoeMatt/DriveManager) | ![](https://img.shields.io/github/stars/JoeMatt/DriveManager?style=flat-square&label=&color=00e599) | Creator | macOS dashboard and verified copies for external drives. |
+| <img src="assets/logos/dir-drivemanager.webp" width="20" height="20" alt="" align="absmiddle"> [**JoeMatt/drivelink**](https://github.com/JoeMatt/drivelink) | ![](https://img.shields.io/github/stars/JoeMatt/drivelink?style=flat-square&label=&color=00e599) | Creator | Swift package: Bonjour pairing and an encrypted channel between the drive apps. |
 
-**Other notable contributions:** [RetroArch](https://github.com/libretro/RetroArch) (Apple platform drivers — camera, microphone, CoreMIDI, CoreLocation) · [SideStore](https://github.com/SideStore/SideStore) (org member, 21 merged PRs) · [swift-corelibs-foundation](https://github.com/swiftlang/swift-corelibs-foundation) · [Mono / Xamarin](https://github.com/mono/mono) (CoreMIDI, CoreAudio, Foundation C# wrappers for MonoMac) · [GLideN64](https://github.com/gonetz/GLideN64) · [mupen64plus-core](https://github.com/mupen64plus/mupen64plus-core) · [UTM](https://github.com/utmapp/UTM) · [Flycast](https://github.com/flyinghead/flycast) · [GNUstep PBXBuild](https://github.com/gnustep/tools-pbxbuild)
+#### Other contributions
 
-**More of my projects:** [PINCache.Swift](https://github.com/JoeMatt/PINCache.Swift) · [Beatport Pro to Traktor (Ruby)](https://github.com/JoeMatt/beatportproToTraktor) · [RetroArch shader compilation for Metal](https://github.com/JoeMatt/slang-shaders-metal)
+| | |
+|---|---|
+| **Emulation** | <img src="assets/logos/oss-libretro.webp" width="16" height="16" alt=""> [RetroArch](https://github.com/libretro/RetroArch): Apple camera, microphone, CoreMIDI and CoreLocation drivers<br><img src="assets/logos/oss-gonetz.webp" width="16" height="16" alt=""> [GLideN64](https://github.com/gonetz/GLideN64) · <img src="assets/logos/oss-mupen64plus.webp" width="16" height="16" alt=""> [mupen64plus-core](https://github.com/mupen64plus/mupen64plus-core) · <img src="assets/logos/oss-flyinghead.webp" width="16" height="16" alt=""> [Flycast](https://github.com/flyinghead/flycast) · <img src="assets/logos/oss-utmapp.webp" width="16" height="16" alt=""> [UTM](https://github.com/utmapp/UTM) |
+| **Apple platforms** | <img src="assets/logos/oss-sidestore.webp" width="16" height="16" alt=""> [SideStore](https://github.com/SideStore/SideStore): org member, 21 merged PRs<br>[swift-corelibs-foundation](https://github.com/swiftlang/swift-corelibs-foundation) · [GNUstep PBXBuild](https://github.com/gnustep/tools-pbxbuild) |
+| **.NET on the Mac** | <img src="assets/logos/oss-mono.webp" width="16" height="16" alt=""> [Mono / Xamarin](https://github.com/mono/mono): CoreMIDI, CoreAudio and Foundation C# wrappers for MonoMac |
+| **My smaller projects** | [PINCache.Swift](https://github.com/JoeMatt/PINCache.Swift) · [Beatport Pro to Traktor](https://github.com/JoeMatt/beatportproToTraktor) (Ruby) · [RetroArch shaders compiled for Metal](https://github.com/JoeMatt/slang-shaders-metal) |
 
 <details>
 <summary>Early iPhone projects and commercial apps</summary>
@@ -143,23 +194,9 @@ I started writing iOS apps [before Apple released the SDK](https://joemattiello.
 
 - **[Provenance](https://github.com/Provenance-Emu/Provenance)** — multi-system iOS/tvOS/macOS emulator, App Store launch Jan 2025, 6.4k GitHub stars, 79 contributors, 9.3k Discord members, 388k+ GitHub release downloads
 - **[Multi-agent CI orchestration](https://joemattiello.dev/ai/)** across the Provenance org — Claude (Sonnet+Opus auto-routed by static diff analysis) + Cursor + Kimi sharing one dispatch vocabulary. [Case study →](https://joemattiello.dev/#impact)
-- **[Atari Jaguar 240p Test Suite](https://github.com/JoeMatt/atari_jaguar_240p_test_suite)** — bare-metal m68k port of Artemio Urbina's 240p Test Suite. Built end-to-end with Claude Code + Copilot/Qodo as adversarial reviewers. **36 PRs in 10 days, ~84% AI co-authored.** [PR #27 (PAL pass)](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/pull/27) · [smoke-test CI](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml)
+- **[Atari Jaguar 240p Test Suite](https://github.com/JoeMatt/atari_jaguar_240p_test_suite)**: my fork of BitJag's bare-metal Jaguar port of Artemio Urbina's 240p Test Suite. Built with Claude Code, with a Copilot or Qodo review on every merged PR. **31 PRs merged and 12 releases between April 19 and 28, 2026.** [PR #27 (PAL pass)](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/pull/27) · [smoke-test CI](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml)
 - **[virtualjaguar-libretro](https://github.com/libretro/virtualjaguar-libretro)** — maintainer; first open-source Atari Jaguar CD emulation. 28 merged PRs.
 - **[AI tooling at Wayfair](https://joemattiello.dev/ai/)** — custom MCP servers, Claude skills/plugins, n8n workflows for the App Infrastructure team supporting 60+ mobile engineers
-
----
-
-### GitHub activity
-
-<p align="center">
-  <a href="https://github.com/JoeMatt">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=JoeMatt&amp;rank_icon=percentile&amp;show_icons=true&amp;include_all_commits=true&amp;theme=radical"
-      alt="Joseph Mattiello’s GitHub contribution statistics"
-      width="495"
-    />
-  </a>
-</p>
 
 ---
 
