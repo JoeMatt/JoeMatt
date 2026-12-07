@@ -57,6 +57,20 @@ I created Provenance EMU, iFly, and iCube, and maintain the Virtual Jaguar libre
       <sub>USBSmart replaying a saved four-drive hardware scan.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite#screenshots"><img src="assets/jaguar-240p-main-menu.webp" width="320" alt="The 240p Test Suite main menu on the Atari Jaguar: Test Patterns, Video Tests, Audio Tests, Hardware Tools and Screen Savers"></a><br>
+      <strong><a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite">Atari Jaguar 240p Test Suite</a></strong><br>
+      Calibration patterns, lag tests and hardware probes on one bare-metal Jaguar cart ROM. <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite/releases">v1.3.1</a> runs in PAL or NTSC.<br>
+      <sub>Fork of BitJag's port of <a href="https://github.com/ArtemioUrbina/240pTestSuite">Artemio Urbina's suite</a>. Captured in the Virtual Jaguar libretro core.</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite#screenshots"><img src="assets/jaguar-240p-smpte-bars.webp" width="320" alt="SMPTE color bars from the 240p Test Suite on the Atari Jaguar"></a><br>
+      <strong>SMPTE color bars</strong><br>
+      Its CI builds the Virtual Jaguar core and boots every PR's ROM for 60 frames, then uploads the last frame.<br>
+      <sub><a href="https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml">Smoke-test workflow</a></sub>
+    </td>
+  </tr>
 </table>
 
 - **[Wayfair mobile infrastructure](https://joemattiello.dev/#impact)** · Built a video compression and caching pipeline with an estimated **$2M/year** in bandwidth savings.
@@ -143,7 +157,7 @@ I started writing iOS apps [before Apple released the SDK](https://joemattiello.
 
 - **[Provenance](https://github.com/Provenance-Emu/Provenance)** — multi-system iOS/tvOS/macOS emulator, App Store launch Jan 2025, 6.4k GitHub stars, 79 contributors, 9.3k Discord members, 388k+ GitHub release downloads
 - **[Multi-agent CI orchestration](https://joemattiello.dev/ai/)** across the Provenance org — Claude (Sonnet+Opus auto-routed by static diff analysis) + Cursor + Kimi sharing one dispatch vocabulary. [Case study →](https://joemattiello.dev/#impact)
-- **[Atari Jaguar 240p Test Suite](https://github.com/JoeMatt/atari_jaguar_240p_test_suite)** — bare-metal m68k port of Artemio Urbina's 240p Test Suite. Built end-to-end with Claude Code + Copilot/Qodo as adversarial reviewers. **36 PRs in 10 days, ~84% AI co-authored.** [PR #27 (PAL pass)](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/pull/27) · [smoke-test CI](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml)
+- **[Atari Jaguar 240p Test Suite](https://github.com/JoeMatt/atari_jaguar_240p_test_suite)**: my fork of BitJag's bare-metal Jaguar port of Artemio Urbina's 240p Test Suite. Built with Claude Code, with a Copilot or Qodo review on every merged PR. **31 PRs merged and 12 releases between April 19 and 28, 2026.** [PR #27 (PAL pass)](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/pull/27) · [smoke-test CI](https://github.com/JoeMatt/atari_jaguar_240p_test_suite/blob/main/.github/workflows/build.yml)
 - **[virtualjaguar-libretro](https://github.com/libretro/virtualjaguar-libretro)** — maintainer; first open-source Atari Jaguar CD emulation. 28 merged PRs.
 - **[AI tooling at Wayfair](https://joemattiello.dev/ai/)** — custom MCP servers, Claude skills/plugins, n8n workflows for the App Infrastructure team supporting 60+ mobile engineers
 
